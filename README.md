@@ -18,20 +18,19 @@ The portfolio is fully responsive and designed with a modern user interface to p
 
 # 🖥 Home Page
 
-![Home Page](screenshots/home.png)
+![Home Page](https://raw.githubusercontent.com/tahreem636/portfolio/main/homepage.png)
 
 ---
 
 # 👨‍💻 About Page
 
-![About Page](screenshots/about.png)
+![About Page](https://raw.githubusercontent.com/tahreem636/portfolio/main/about-page.png)
 
 ---
 
 # 🚀 Projects Page
 
-![Projects Page](screenshots/projects.png)
-
+![Projects Page](https://raw.githubusercontent.com/tahreem636/portfolio/main/projects-page.png)
 ---
 
 # ✨ Features
