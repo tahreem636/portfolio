@@ -88,8 +88,7 @@ Portfolio/
 │
 ├── css/
 │   ├── style.css
-│   ├── responsive.css
-│   └── animations.css
+│   
 │
 ├── js/
 │   └── script.js
